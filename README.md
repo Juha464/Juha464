@@ -249,7 +249,7 @@ Surfaces engagement patterns and flags high-potential channels before they trend
         │     Architectural Complexity vs. Performance — Brain Tumour MRI
         │     5 architectures · 5-fold CV · Grad-CAM++ · Wilcoxon test
         │
- 2025   ●───  B.Sc. in Computer Science & Engineering
+ 2025   ●───  B. Sc. (Engg.) in Computer Science 
         │     Metropolitan University, Sylhet  ·  CGPA 3.52 / 4.00
         │
    ·    ●───  Python Programming & Basic Data Science · 80 Hours
