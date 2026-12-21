@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=MD%20Mahfuzur%20Rahman&fontSize=44&fontColor=ffffff&fontAlignY=33&desc=Deep%20Learning%20%C2%B7%20Medical%20Imaging%20%C2%B7%20Explainable%20AI&descSize=15&descAlignY=53&animation=fadeIn&color=0:0B1120,45:0E7490,75:38BDF8,100:A78BFA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&text=Md%20Mahfuzur%20Rahman&fontSize=44&fontColor=ffffff&fontAlignY=33&desc=Deep%20Learning%20%C2%B7%20Medical%20Imaging%20%C2%B7%20Explainable%20AI&descSize=15&descAlignY=53&animation=fadeIn&color=0:0B1120,45:0E7490,75:38BDF8,100:A78BFA" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Machine+Learning+%7C+Deep+Learning;Medical+Image+Analysis+%7C+Computer+Vision;Explainable+AI+%7C+Model+Evaluation;Researching+Architecture+%26+Performance;Building+Data-Driven+AI+Systems" />
 
